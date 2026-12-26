@@ -1,0 +1,9 @@
+App/
+Source/
+*.exe
+*.dll
+*.zip
+*.log
+dock_config*
+*.pdb
+.env*
