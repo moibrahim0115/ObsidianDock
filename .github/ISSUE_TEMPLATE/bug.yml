@@ -1,0 +1,24 @@
+name: Bug report / مشكلة
+description: Report a reproducible problem in the Windows preview.
+title: "[Bug] "
+body:
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, display scaling and dock version
+      placeholder: Windows 11, 125%, Preview 1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: English or Arabic is welcome. Omit personal paths, settings files and private screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
